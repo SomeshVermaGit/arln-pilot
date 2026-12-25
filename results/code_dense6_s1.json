@@ -1,0 +1,12 @@
+{
+ "task": "code",
+ "model": "dense6",
+ "seed": 1,
+ "steps": 1200,
+ "params": 720640,
+ "train_seconds": 218,
+ "dense": {
+  "bpb": 2.2532031400592865,
+  "bpb_second_half": 2.2097342670797353
+ }
+}

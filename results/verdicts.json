@@ -1,0 +1,34 @@
+{
+ "H1": {
+  "verdict": "FAIL",
+  "detail": "gain vs dense6 0.44% (need >= 3%), per seed [0.11, 1.25, -0.03]"
+ },
+ "H2": {
+  "verdict": "FAIL",
+  "detail": "gap to dense20 6.24% (need <= 5%), param ratio 0.39 (need < 0.5)"
+ },
+ "H3": {
+  "verdict": "FAIL",
+  "detail": "bpb gain over plain loop: gate -0.0211, mem -0.0192, gatemem -0.0407; N=32 minus N=8 for gatemem +0.0016 (need <= 0)"
+ },
+ "H4": {
+  "verdict": "FAIL",
+  "detail": "continuation bpb advantage of Delta over: gatemem +0.0054, film +0.0038, perpass -0.0126"
+ },
+ "H5": {
+  "verdict": "PASS",
+  "detail": "passes saved 70.5% (need >= 30%), quality change -0.01% (need <= +1%); router comparison not run"
+ },
+ "H5_eps_0.002": {
+  "mean_passes": 3.969390869140625,
+  "bpb": 2.245050675124212
+ },
+ "H6": {
+  "verdict": "NOT TESTED",
+  "detail": "needs the pathway library and a domain stream; outside this pilot"
+ },
+ "H7": {
+  "verdict": "NOT TESTED",
+  "detail": "needs the controller on three devices; outside this pilot"
+ }
+}

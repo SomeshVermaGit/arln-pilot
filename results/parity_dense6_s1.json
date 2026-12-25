@@ -1,0 +1,22 @@
+{
+ "task": "parity",
+ "model": "dense6",
+ "seed": 1,
+ "steps": 1500,
+ "params": 671618,
+ "train_seconds": 62,
+ "by_T": {
+  "32": {
+   "token_acc": 0.8560791015625,
+   "seq_acc": 0.08203125
+  },
+  "64": {
+   "token_acc": 0.68121337890625,
+   "seq_acc": 0.0
+  },
+  "128": {
+   "token_acc": 0.591156005859375,
+   "seq_acc": 0.0
+  }
+ }
+}
